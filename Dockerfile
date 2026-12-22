@@ -3,6 +3,9 @@
 # lo que permite reducir el tamaño final de la imagen.
 FROM node:22-alpine
 
+#Fix
+RUN apk update && apk upgrade
+
 # Establece /app como directorio de trabajo dentro del contenedor.
 # Los siguientes comandos se ejecutarán tomando esta ruta como referencia.
 WORKDIR /app
